@@ -36,3 +36,5 @@ JDISPは日本語表示専用です。日本語を入力する場合は、`CALL 
 Nextorでは、JDISPをマッパーRAMに常駐させることで、ほかの
 プログラムが使うメモリ（TPA）をできるだけ広く残せます。
 
+- [JDISPの対応環境と主な特長](https://github.com/itoh-dev/MSX/tree/main/JDISP)
+- [JDISP 1.00のダウンロードページ](https://github.com/itoh-dev/MSX/releases/tag/JDISP-v1.00)

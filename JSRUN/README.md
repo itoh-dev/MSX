@@ -30,6 +30,6 @@ ZIP内の日本語ROM一覧
 
 ## ダウンロード
 
-[JSRUN 0.90のダウンロードページ](https://github.com/itoh-dev/MSX/releases/tag/JSRUN-v0.90)
+[JSRUN 0.90の配布ZIPとリリース情報](https://github.com/itoh-dev/MSX/releases/tag/JSRUN-v0.90)
 
 配布ZIPは `JSRUN-090.Zip` です。導入手順と使用方法は、同梱の `READMEJA.TXT` をご覧ください。

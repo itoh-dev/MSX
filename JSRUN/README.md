@@ -14,6 +14,20 @@ JSRUNは、MSX-DOS2／Nextorで動作する80桁表示の日本語SofaRunファ�
 - JSRUN単体でノンインターレースの日本語表示に対応します。インターレース表示には、[JDISP](../JDISP/) をマッパーRAMに常駐させて使用します。
 - 0.90では、SofaROM・SofaRunItへ追加の起動オプションを指定できません。
 
+## スクリーンショット
+
+### ZIP内の日本語ROMファイル一覧
+
+![ZIP内の日本語ROMファイル一覧](images/rom-list.png)
+
+### 連番DSKをまとめて表示した一覧
+
+![連番DSKをまとめて表示した一覧](images/multi-disk-list.png)
+
+### 単独のDSKと複数枚組のDSKが混在する一覧
+
+![単独のDSKと複数枚組のDSKが混在する一覧](images/mixed-disk-list.png)
+
 ## ダウンロード
 
 [JSRUN 0.90のダウンロードページ](https://github.com/itoh-dev/MSX/releases/tag/JSRUN-v0.90)

@@ -16,17 +16,9 @@ JSRUNは、MSX-DOS2／Nextorで動作する80桁表示の日本語SofaRunファ�
 
 ## スクリーンショット
 
-### ZIP内の日本語ROMファイル一覧
-
-![ZIP内の日本語ROMファイル一覧](images/rom-list.png)
-
-### 連番DSKをまとめて表示した一覧
-
-![連番DSKをまとめて表示した一覧](images/multi-disk-list.png)
-
-### 単独のDSKと複数枚組のDSKが混在する一覧
-
-![単独のDSKと複数枚組のDSKが混在する一覧](images/mixed-disk-list.png)
+| <img src="images/rom-list.png" alt="ZIP内の日本語ROM一覧" width="300"><br>ZIP内の日本語ROM一覧 | <img src="images/multi-disk-list.png" alt="連番DSKをまとめた一覧" width="300"><br>連番DSKをまとめた一覧 |
+| :---: | :---: |
+| <img src="images/mixed-disk-list.png" alt="単独DSKと複数枚組の混在" width="300"><br>単独DSKと複数枚組の混在 | |
 
 ## ダウンロード
 

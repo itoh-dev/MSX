@@ -1,7 +1,7 @@
 
 ＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋＋
 
-＋　　　　　　　JDISP 1.01 ー MSX 日本語表示ドライバ　　　　　　　 　＋
+＋　　　　　　　JDISP 1.02 ー MSX 日本語表示ドライバ　　　　　　　 　＋
 
 ＋　for MSX2/2+/TurboR/1chipMSX & MSX-DOS1/2/Nextor　　　　　　＋
 
@@ -37,4 +37,4 @@ Nextorでは、JDISPをマッパーRAMに常駐させることで、ほかの
 プログラムが使うメモリ（TPA）をできるだけ広く残せます。
 
 - [JDISPの対応環境と主な特長](https://github.com/itoh-dev/MSX/tree/main/JDISP)
-- [JDISP 1.01のダウンロードページ](https://github.com/itoh-dev/MSX/releases/tag/JDISP-v1.01)
+- [JDISP 1.02のダウンロードページ](https://github.com/itoh-dev/MSX/releases/tag/JDISP-v1.02)
